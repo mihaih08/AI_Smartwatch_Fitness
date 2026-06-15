@@ -1,0 +1,5 @@
+Model,Accuracy
+Random Forest,0.7318435754189944
+K-Nearest Neighbors,0.6799680766161214
+Decision Tree,0.4748603351955307
+Logistic Regression,0.30646448523543496
